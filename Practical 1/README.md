@@ -1,7 +1,7 @@
 # Practical 1: Basic HTML Webpage
 
 **Course:** Tinkerlab (Computer Science)  
-**PRN:** 26070521305  
+**PRN:** 26070521298
 
 ## Aim
 To create a basic webpage demonstrating HTML text formatting, ordered/unordered lists, and tables.
