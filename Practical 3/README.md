@@ -10,25 +10,28 @@ This practical demonstrates the use of HTML forms and CSS styling to create an a
 
 Technologies Used
 
-HTML
-CSS
+- HTML
+- CSS
+
 Features
 
-Full Name
-Email ID
-College Name
-PRN
-Event Selection
-Submit Button
+- Full Name
+- Email ID
+- College Name
+- PRN
+- Event Selection
+- Submit Button
+
 Output
 
 The Event Registration Form of SIT Nagpur is displayed successfully.
+## Output
 
-Output
 The Event Registration Form is successfully displayed.
 
-Live Output
-Click here to view Practical 3
+## Live Output
+
+[Click here to view Practical 3](https://bhiwagadejiya-lgtm.github.io/Tinkerlab_CS_26070521305/Practical%203/index.html)
 
 Result
 
