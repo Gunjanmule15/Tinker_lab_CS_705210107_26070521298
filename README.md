@@ -41,5 +41,7 @@ Output
 The LED glows according to the programmed instructions.
 The buzzer produces sound according to the programmed instructions.
 Both components operate as controlled by the Arduino UNO.
+Tinker Link
+https://www.tinkercad.com/things/kGBzAbmNlut-practical-9/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard
 
 Result: Successfully interfaced and controlled an LED and buzzer using Arduino UNO.
