@@ -26,7 +26,7 @@ The Arduino UNO executes the uploaded program and controls the connected compone
 The project produces the desired output according to the uploaded Arduino program.
 
 ## Tinkercad Link
-https://www.tinkercad.com/things/fJQZ5a6MOOW-26070521305jiya-bhiwagadepractical-7/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard
+
 
 ## 7. Applications
 - Electronics Projects
