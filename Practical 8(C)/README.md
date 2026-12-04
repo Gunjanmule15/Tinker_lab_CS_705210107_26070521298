@@ -28,8 +28,7 @@ The Arduino source code (`.ino`) is uploaded in this repository.
 ## 7. Output
 The LED blinks according to the values received from the analog sensor.
 
-## TINKER LINK
-https://www.tinkercad.com/things/kKKG34hj77R-mighty-gogo-crift/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard
+## TINKER LINKhttps://www.tinkercad.com/things/kKKG34hj77R-mighty-gogo-crift/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard
 
 ## 8. Applications
 - Automatic Lighting Systems
