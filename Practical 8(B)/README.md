@@ -26,8 +26,7 @@ The Arduino source code (`.ino`) is uploaded in this repository.
 The LCD displays the programmed text or message on its screen.
 
 ## TINKERCAD LINK
-https://www.tinkercad.com/things/84Yzbvr3hHa-lcd/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard
-
+https://www.tinkercad.com/things/cbBh8WF6AA7-sizzling-lahdi-luulia/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard
 ## 8. Applications
 - Digital Display Systems
 - Temperature Monitoring
