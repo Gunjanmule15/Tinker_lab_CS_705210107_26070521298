@@ -26,8 +26,7 @@ The Arduino source code (`.ino`) is uploaded in this repository.
 The servo motor continuously sweeps between 0° and 180°.
 
 ## TINKERCAD LINK
-https://www.tinkercad.com/things/4ISZQjSSNng-servo-motor/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard
-
+https://www.tinkercad.com/things/lAj8Olggw8J-stunning-robo-esboo/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard
 ## 8. Applications
 - Robotics
 - Automatic Door Systems
