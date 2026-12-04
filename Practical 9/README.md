@@ -1,26 +1,42 @@
-Experiment: Automatic LED Control Using LDR and Arduino UNO
-1. Aim
-To design and implement an automatic LED control system using an Arduino UNO and a Light Dependent Resistor (LDR) that detects changes in light intensity and controls the LED accordingly.
-2. Theory
-An LDR (Light Dependent Resistor) is a sensor whose resistance changes according to the intensity of light falling on its surface. When light intensity increases, the resistance of the LDR decreases, and when light intensity decreases, its resistance increases.
 
-In this experiment, an LDR is connected to the Arduino UNO to detect the surrounding light intensity. The Arduino reads the analog values from the LDR and processes them according to the programmed conditions.
+# LDR Sensor Using Arduino UNO
 
-An LED (Light Emitting Diode) is connected to the Arduino as an output device. Based on the light intensity detected by the LDR, the Arduino can control the LED.
-- Bright environment: The LDR detects higher light intensity.
-- Dark environment: The LDR detects lower light intensity, and the LED can be switched ON automatically.
-This experiment demonstrates the application of sensors, analog input, and digital output in an automatic lighting system.
-3. Components Required
-1. Arduino UNO
-2. LDR (Light Dependent Resistor)
-3. LED
-4. Resistor
-5. Connecting wires
-6. USB cable
-4. Applications
-- Automatic street lighting systems.
-- Smart home lighting.
-- Energy-saving lighting systems.
-- Light-sensitive security systems.
-Conclusion: This experiment demonstrates how an Arduino UNO uses an LDR sensor to detect light intensity and control an LED automatically, reducing manual effort and saving energy.
-Tinkercad LINK: https://www.tinkercad.com/things/kGBzAbmNlut-practical-9/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard
+## 1. Project Description
+This project demonstrates the use of an LDR (Light Dependent Resistor) sensor with Arduino UNO to detect light intensity and control an LED according to the surrounding light conditions.
+
+## 2. Aim
+To interface an LDR sensor with Arduino UNO and detect changes in light intensity.
+
+## 3. Components Required
+- Arduino UNO Board
+- LDR Sensor
+- LED
+- 220Ω Resistor
+- 10kΩ Resistor
+- Breadboard
+- Jumper Wires
+- USB Cable
+
+## 4. Software Used
+- Arduino IDE
+- Arduino Programming Language (C/C++)
+
+## 5. Working
+The LDR sensor detects surrounding light intensity and sends analog values to the Arduino. The Arduino reads these values using `analogRead()` and controls the LED according to the light level.
+
+## 6. Code
+The Arduino source code (`.ino`) is uploaded in this repository.
+
+## 7. Output
+The LED turns ON or OFF depending on the light intensity detected by the LDR sensor.
+
+## TINKER LINK
+https://www.tinkercad.com/things/kGBzAbmNlut-practical-9/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard
+## 8. Application
+- Automatic Street Lights
+- Smart Lighting Systems
+- Light Detection Systems
+- Home Automation
+
+## 9. Conclusion
+This project helps to understand LDR sensor interfacing, analog input, and automatic LED control using Arduino UNO.
