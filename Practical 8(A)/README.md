@@ -28,7 +28,7 @@ The Arduino source code (`.ino`) is available in this repository.
 Both LEDs blink alternately. When the red LED is ON, the green LED is OFF, and vice versa.
 
 ## TINKERCAD LINK
-https://www.tinkercad.com/things/hdMsYHARli5-swanky-blorr/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard
+https://www.tinkercad.com/things/4YX6cAejLOZ-magnificent-uusam/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard
 
 ## 8. Applications
 - Traffic Light Systems
