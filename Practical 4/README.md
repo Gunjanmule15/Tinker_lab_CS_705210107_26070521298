@@ -39,7 +39,7 @@ Output
 The responsive webpage was successfully created and tested in the browser. The webpage adjusts its layout according to different screen sizes.
 
 Live Webpage:
-https://github.com/Gunjanmule15/Tinker_lab_CS_705210107_26070521298/edit/main/Practical%204/README.md
+https://github.com/Gunjanmule15/Tinker_lab_CS_705210107_26070521298/edit/main/Practical%204/
 
 
 Successfully designed and developed a responsive webpage using different CSS techniques, Flexbox, and Media Queries.
